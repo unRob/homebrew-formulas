@@ -1,24 +1,24 @@
 class Milpa < Formula
   desc "Tool to care for one's own garden of scripts"
   homepage "https://milpa.dev"
-  version "0.0.0-beta.7"
+  version "0.0.0-beta.8"
   license "Apache-2.0"
   stable do
     os = "darwin"
     arch = "amd64"
     on_macos do
-      sha256 "d829f7522ab11c8845d17c693b9cf5cdc45042f5cf9f88b639ce4370bdeeaf21" # darwin_amd64
+      sha256 "4f5e7906a9158df05dbfb06842f4f4497f5ef94389cdfc948a7ffe41e2a60b0b" # darwin_amd64
       on_arm do
         arch = "arm64"
-        sha256 "039c3d6302bcc0808ba3c92758eda3b703f70a29b037a8ee8f1fdb9b7945ee64" # darwin_arm64
+        sha256 "1fcbd0e32da582e8f5e1ece4a3c9f4eeb49e17f481c34bb50c04b5a3c9a144e4" # darwin_arm64
       end
     end
     on_linux do
-      sha256 "a96bd7dcd1c2f83cbbe12a07b7510ad873f3709ee4f90f7f56a644f656518b59" # linux_amd64
+      sha256 "4071acd757bd71c608d143b597ecc7abe498965726309dff6beb10c259660be4" # linux_amd64
       os = "linux"
       on_arm do
         arch = "arm64"
-        sha256 "7a95ffca5b8b890ec18a21db5050964be326eb48c2e389691a8ad18f3614eeb3" # linux_arm64
+        sha256 "8ec981d3e8030aa4b7d2ed0fe856bf773f6bed52230024d6d710858f4209486a" # linux_arm64
       end
     end
     url "https://github.com/unRob/milpa/releases/download/#{version}/milpa-#{os}-#{arch}.tgz"
